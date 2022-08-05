@@ -6,7 +6,6 @@ The block's type depends on the options choosed when creating the SB3 file (drop
 - Check the **x_SH3D**, **y_SH3D** and **direction_SH3D** variables to track the observer's position and direction in the virtual tour.
 - Drag'n'drop the ScratchHome action blocks from the left menu: Colour an object, Turn off/on a lamp, sensor of clicked objects.
 
-Translated with www.DeepL.com/Translator (free version)
 
 # français
 
