@@ -1,3 +1,6 @@
+# video demo
+[https://mediacad.ac-nantes.fr/m/20653](https://mediacad.ac-nantes.fr/m/20653)
+
 # english
 
 This plugin is [ScratchtHome](https://github.com/technologiescollege/ScratchHome) version 2! It has been developed for communication between [Scratch3](https://scratch.mit.edu/) and [SweetHome3D](https://sweethome3d.com/). It is meaned to work with Scratch 3 by creating the ScratchHome Extension, and it uses a Python server to relay all information between Scratch and the plugin in SweetHome3D.
