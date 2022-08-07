@@ -1,5 +1,6 @@
 # video demo
-[https://mediacad.ac-nantes.fr/m/20653](https://mediacad.ac-nantes.fr/m/20653)
+[https://mediacad.ac-nantes.fr/m/20695](https://mediacad.ac-nantes.fr/m/20695)
+![screen capture with SweetHome3D + Scratch3](https://github.com/technologiescollege/ScratchHome2.0/blob/master/documentation/8.demo_v1.5.jpg)
 
 # english
 
