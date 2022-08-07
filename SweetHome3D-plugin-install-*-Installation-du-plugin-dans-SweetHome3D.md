@@ -1,3 +1,6 @@
+# video demo
+[https://mediacad.ac-nantes.fr/m/20647](https://mediacad.ac-nantes.fr/m/20647)
+
 # english
 
 - Download the plugin zip file [https://github.com/kimokipo/ScratchHome2.0/releases/latest](https://github.com/kimokipo/ScratchHome2.0/releases/latest)
